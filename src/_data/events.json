@@ -13,14 +13,14 @@
   },
   {
     "date": "Nov 30",
+    "label": "Asteroid 2026 WJ4 close approach, 0.00 AU"
+  },
+  {
+    "date": "Nov 30",
     "label": "Asteroid 2025 CP1 close approach, 0.03 AU"
   },
   {
-    "date": "Dec 03",
-    "label": "Asteroid 2026 WK1 close approach, 0.01 AU"
-  },
-  {
-    "date": "Dec 04",
-    "label": "Asteroid 2019 XF2 close approach, 0.01 AU"
+    "date": "Dec 01",
+    "label": "Asteroid 2026 WK4 close approach, 0.02 AU"
   }
 ]
