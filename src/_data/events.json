@@ -10,5 +10,17 @@
   {
     "date": "Aug 09",
     "label": "New Horizons KBO candidate observation window"
+  },
+  {
+    "date": "Dec 04",
+    "label": "Asteroid 2019 XF2 close approach, 0.01 AU"
+  },
+  {
+    "date": "Dec 04",
+    "label": "Asteroid 2026 WJ5 close approach, 0.01 AU"
+  },
+  {
+    "date": "Dec 04",
+    "label": "Asteroid 2026 WN5 close approach, 0.01 AU"
   }
 ]
