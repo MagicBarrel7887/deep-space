@@ -51,9 +51,9 @@
   },
   {
     "name": "Parker Solar Probe",
-    "distanceAu": 1.3,
-    "lightTime": "10m",
-    "speed": "37.4 km/s",
+    "distanceAu": 1,
+    "lightTime": "8m",
+    "speed": "0.2 km/s",
     "launched": "Aug 12, 2018",
     "status": "Nominal, near-perihelion pass",
     "news": [

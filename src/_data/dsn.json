@@ -1,16 +1,5 @@
 [
   {
-    "id": "DSS-25",
-    "site": "Goldstone",
-    "diameter": "34m",
-    "target": "ORX",
-    "band": "—",
-    "status": "active",
-    "signalType": "data",
-    "dataRate": "200 bps",
-    "rtlt": "8m"
-  },
-  {
     "id": "DSS-14",
     "site": "Goldstone",
     "diameter": "70m",
@@ -20,48 +9,46 @@
     "note": "no active target in feed right now"
   },
   {
+    "id": "DSS-26",
+    "site": "Goldstone",
+    "diameter": "34m",
+    "target": "STA",
+    "band": "—",
+    "status": "active",
+    "signalType": null,
+    "dataRate": null,
+    "rtlt": null
+  },
+  {
     "id": "DSS-23",
     "site": "Unknown",
     "diameter": "?",
-    "target": "CHDR",
+    "target": "WIND",
     "band": "—",
     "status": "active",
     "signalType": "data",
-    "dataRate": "1.2 Mbps",
+    "dataRate": "6.4 kbps",
     "rtlt": "0m"
   },
   {
     "id": "DSS-24",
     "site": "Goldstone",
     "diameter": "34m",
-    "target": "JWST",
-    "band": "—",
-    "status": "active",
-    "signalType": "data",
-    "dataRate": "28.0 Mbps",
-    "rtlt": "0m"
-  },
-  {
-    "id": "DSS-26",
-    "site": "Goldstone",
-    "diameter": "34m",
-    "target": "MMS1",
-    "band": "—",
-    "status": "active",
-    "signalType": null,
-    "dataRate": null,
-    "rtlt": "0m"
-  },
-  {
-    "id": "DSS-63",
-    "site": "Madrid",
-    "diameter": "70m",
-    "target": "MRO",
+    "target": "DSCO",
     "band": "—",
     "status": "active",
     "signalType": null,
     "dataRate": null,
     "rtlt": null
+  },
+  {
+    "id": "DSS-25",
+    "site": "Goldstone",
+    "diameter": "34m",
+    "target": "—",
+    "band": "—",
+    "status": "idle",
+    "note": "no active target in feed right now"
   },
   {
     "id": "DSS-55",
@@ -73,52 +60,65 @@
     "note": "no active target in feed right now"
   },
   {
+    "id": "DSS-56",
+    "site": "Madrid",
+    "diameter": "34m",
+    "target": "SOHO",
+    "band": "—",
+    "status": "active",
+    "signalType": "data",
+    "dataRate": "245.8 kbps",
+    "rtlt": "0m"
+  },
+  {
     "id": "DSS-65",
     "site": "Madrid",
     "diameter": "34m",
-    "target": "PSYC",
+    "target": "MMS1",
     "band": "—",
     "status": "active",
-    "signalType": null,
-    "dataRate": null,
-    "rtlt": "24m"
+    "signalType": "data",
+    "dataRate": "2.5 Mbps",
+    "rtlt": "0m"
   },
   {
-    "id": "DSS-53",
-    "site": "Unknown",
-    "diameter": "?",
-    "target": "EURC",
+    "id": "DSS-54",
+    "site": "Madrid",
+    "diameter": "34m",
+    "target": "CHDR",
     "band": "—",
     "status": "active",
-    "signalType": null,
-    "dataRate": null,
-    "rtlt": "1m"
+    "signalType": "data",
+    "dataRate": "1.2 Mbps",
+    "rtlt": "0m"
+  },
+  {
+    "id": "DSS-63",
+    "site": "Madrid",
+    "diameter": "70m",
+    "target": "VGR1",
+    "band": "—",
+    "status": "active",
+    "signalType": "data",
+    "dataRate": "160 bps",
+    "rtlt": "48h 03m"
   },
   {
     "id": "DSS-34",
     "site": "Canberra",
     "diameter": "34m",
-    "target": "—",
-    "band": "—",
-    "status": "idle",
-    "note": "no active target in feed right now"
-  },
-  {
-    "id": "DSS-35",
-    "site": "Canberra",
-    "diameter": "34m",
-    "target": "SPP",
+    "target": "JWST",
     "band": "—",
     "status": "active",
     "signalType": "data",
-    "dataRate": "160 bps",
-    "rtlt": "21m"
+    "dataRate": "28.0 Mbps",
+    "rtlt": "0m"
   },
   {
-    "id": "DSS-36",
+    "id": "DSS-43",
     "site": "Canberra",
-    "diameter": "34m",
-    "target": "LRO",
+    "diameter": "70m",
+    "target": "HCRA",
     "band": "—",
     "status": "active",
     "signalType": null,
@@ -126,14 +126,14 @@
     "rtlt": null
   },
   {
-    "id": "DSS-43",
+    "id": "DSS-35",
     "site": "Canberra",
-    "diameter": "70m",
-    "target": "VGR1",
+    "diameter": "34m",
+    "target": "TEST",
     "band": "—",
     "status": "active",
     "signalType": null,
     "dataRate": null,
-    "rtlt": "48h 03m"
+    "rtlt": "0m"
   }
 ]
