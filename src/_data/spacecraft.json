@@ -3,7 +3,7 @@
     "name": "Voyager 1",
     "distanceAu": 173.4,
     "lightTime": "24h 02m",
-    "speed": "16.8 km/s",
+    "speed": "16.4 km/s",
     "launched": "Sep 5, 1977",
     "status": "2 of 10 instruments still active, power-limited",
     "news": [
@@ -21,7 +21,7 @@
     "name": "Voyager 2",
     "distanceAu": 145.3,
     "lightTime": "20h 09m",
-    "speed": "28.1 km/s",
+    "speed": "27.8 km/s",
     "launched": "Aug 20, 1977",
     "status": "Plasma science instrument powered down, power-limited",
     "news": [
@@ -39,7 +39,7 @@
     "name": "New Horizons",
     "distanceAu": 67.1,
     "lightTime": "9h 18m",
-    "speed": "29.2 km/s",
+    "speed": "28.7 km/s",
     "launched": "Jan 19, 2006",
     "status": "Nominal, searching for next KBO flyby target",
     "news": [
