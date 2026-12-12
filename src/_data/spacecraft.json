@@ -3,7 +3,7 @@
     "name": "Voyager 1",
     "distanceAu": 173.4,
     "lightTime": "24h 02m",
-    "speed": "15.9 km/s",
+    "speed": "15.5 km/s",
     "launched": "Sep 5, 1977",
     "status": "2 of 10 instruments still active, power-limited",
     "news": [
@@ -19,9 +19,9 @@
   },
   {
     "name": "Voyager 2",
-    "distanceAu": 145.3,
+    "distanceAu": 145.4,
     "lightTime": "20h 09m",
-    "speed": "27.4 km/s",
+    "speed": "27.1 km/s",
     "launched": "Aug 20, 1977",
     "status": "Plasma science instrument powered down, power-limited",
     "news": [
@@ -39,7 +39,7 @@
     "name": "New Horizons",
     "distanceAu": 67.1,
     "lightTime": "9h 18m",
-    "speed": "28.3 km/s",
+    "speed": "27.8 km/s",
     "launched": "Jan 19, 2006",
     "status": "Nominal, searching for next KBO flyby target",
     "news": [
@@ -51,9 +51,9 @@
   },
   {
     "name": "Parker Solar Probe",
-    "distanceAu": 1,
-    "lightTime": "8m",
-    "speed": "0.2 km/s",
+    "distanceAu": 1.3,
+    "lightTime": "11m",
+    "speed": "32.0 km/s",
     "launched": "Aug 12, 2018",
     "status": "Nominal, near-perihelion pass",
     "news": [
