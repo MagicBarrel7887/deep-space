@@ -12,15 +12,15 @@
     "label": "New Horizons KBO candidate observation window"
   },
   {
-    "date": "Dec 21",
-    "label": "Asteroid 2026 YF close approach, 0.02 AU"
-  },
-  {
-    "date": "Dec 21",
-    "label": "Asteroid 2026 YV close approach, 0.01 AU"
-  },
-  {
     "date": "Dec 22",
     "label": "Asteroid 2026 XB3 close approach, 0.05 AU"
+  },
+  {
+    "date": "Dec 23",
+    "label": "Asteroid 2026 XW4 close approach, 0.04 AU"
+  },
+  {
+    "date": "Dec 23",
+    "label": "Asteroid 2026 XT6 close approach, 0.03 AU"
   }
 ]
