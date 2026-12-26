@@ -8,13 +8,13 @@
   {
     "tag": "EARTH",
     "title": "Full Globe — VIIRS True Color",
-    "caption": "NASA GIBS/Worldview, 2026-12-24",
+    "caption": "NASA GIBS/Worldview, 2026-12-25",
     "url": "img/earth.jpg"
   },
   {
-    "tag": "MARS · SOL 2078",
-    "title": "Perseverance — NAVCAM_LEFT",
-    "caption": "Jezero Crater, Sol-02078M12:50:21.539",
+    "tag": "MARS · SOL 2079",
+    "title": "Perseverance — SUPERCAM_RMI",
+    "caption": "Jezero Crater, Sol-02079M11:59:58.133",
     "url": "img/mars-latest.jpg"
   },
   {
